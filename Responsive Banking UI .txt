@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Banking UI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f2f5;
+      padding: 20px;
+    }
+
+    .banking-container {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .balance-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+      text-align: center;
+    }
+
+    .balance-card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .balance-amount {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #2d6a4f;
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .deposit {
+      background-color: #40916c;
+      color: white;
+    }
+
+    .deposit:hover {
+      background-color: #2d6a4f;
+    }
+
+    .withdraw {
+      background-color: #d00000;
+      color: white;
+    }
+
+    .withdraw:hover {
+      background-color: #9d0208;
+    }
+
+    @media (max-width: 480px) {
+      .balance-card {
+        padding: 20px;
+      }
+
+      .btn {
+        font-size: 0.9rem;
+        padding: 10px;
+      }
+
+      .balance-amount {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="banking-container">
+    <div class="balance-card">
+      <h2>Current Balance</h2>
+      <p class="balance-amount">₹25.00</p>
+      <div class="buttons">
+        
+        <button class="btn withdraw">Withdraw</button>
+
+      </div>
+      <br>
+      <div class="buttons"><button class="btn deposit">Deposit</button></div>
+    </div>
+  </div>
+</body>
+</html>
